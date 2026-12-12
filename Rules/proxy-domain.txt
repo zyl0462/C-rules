@@ -976,6 +976,7 @@ payload:
 .busu.org
 .busytrade.com
 .buugaa.com
+.buygpt.pro
 .buzzhand.com
 .buzzhand.net
 .buzzorange.com
@@ -1379,6 +1380,7 @@ payload:
 .codeskulptor.org
 .cofacts.tw
 .coffeemanga.to
+.cohere.com
 .coin2co.in
 .coinbase.com
 .coinbene.com
