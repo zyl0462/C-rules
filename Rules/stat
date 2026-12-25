@@ -1,6 +1,6 @@
-#2026/12/25 02:13:31(UTC/GMT+08:00)
-reject rules(240648+225): 240873
+#2026/12/25 12:24:57(UTC/GMT+08:00)
+reject rules(240873+148): 241021
 proxy-domain rules(7599+0): 7599
 proxy rules(9626+0): 9626
 direct rules(3580+0): 3580
-total rules(261453+225): 261678
+total rules(261678+148): 261826
