@@ -2552,6 +2552,7 @@ payload:
 .gjczz.com
 .glarity.app
 .glass8.eu
+.gle
 .global.bing.com
 .global.ssl.fastly.net
 .globaljihad.net
@@ -2632,6 +2633,8 @@ payload:
 .goodtv.com.tw
 .goodtv.tv
 .goofind.com
+.goog
+.google
 .google.ac
 .google.ad
 .google.ae
@@ -7044,6 +7047,7 @@ payload:
 .weiming.info
 .weiquanwang.org
 .weisuo.ws
+.welib.gl
 .welovecock.com
 .welt.de
 .wemigrate.org
